@@ -1,0 +1,180 @@
+{
+  "love": [
+    {
+      "id": "1",
+      "key": "love is pursuit of beauty",
+      "title": "Love as the Pursuit of Beauty",
+      "content": "Plato describes love as the soul's desire to ascend from physical attraction to the appreciation of pure, eternal beauty and truth. In its highest form, love inspires intellectual and spiritual growth, transcending mere bodily pleasure.",
+      "author": "Plato",
+      "book": "The Symposium"
+    },
+    {
+      "id": "2",
+      "key": "love is virtuous friendship",
+      "title": "Love as Virtuous Friendship",
+      "content": "Aristotle believed that the highest form of love is friendship based on virtue, where each person values the other for their moral character and seeks their well-being simply for who they are, not for personal gain.",
+      "author": "Aristotle",
+      "book": "Nicomachean Ethics"
+    },
+    {
+      "id": "3",
+      "key": "love is willing the good of the other",
+      "title": "Love as Willing the Good of the Other",
+      "content": "For Aquinas, love isn’t just a feeling but a deliberate act of will — to desire and actively work for what is best for someone else, mirroring God’s selfless love for humanity.",
+      "author": "St. Thomas Aquinas",
+      "book": "Summa Theologica"
+    },
+    {
+      "id": "4",
+      "key": "love is libidinal projection",
+      "title": "Love as Libidinal Projection",
+      "content": "Freud argued that love is deeply tied to our unconscious desires and sexual drives. We often project our needs and fantasies onto others, making love a complex psychological process rather than just a romantic ideal.",
+      "author": "Sigmund Freud",
+      "book": "Three Essays on the Theory of Sexuality"
+    },
+    {
+      "id": "5",
+      "key": "love is multidimensional",
+      "title": "Love as Four Dimensions",
+      "content": "C.S. Lewis identifies four kinds of love—affection, friendship, romantic desire, and divine love—each unique in its depth, strength, and purpose. Love isn't one emotion, but a spectrum of connections.",
+      "author": "C.S. Lewis",
+      "book": "The Four Loves"
+    },
+    {
+      "id": "6",
+      "key": "love is an art",
+      "title": "Love as an Art",
+      "content": "Fromm insists that love is not just something we 'fall into,' but a skill that must be practiced. It involves discipline, knowledge, and maturity to love truly and deeply.",
+      "author": "Erich Fromm",
+      "book": "The Art of Loving"
+    },
+    {
+      "id": "7",
+      "key": "love is action",
+      "title": "Love as Action",
+      "content": "bell hooks redefines love not as a feeling but as a verb—manifested through care, commitment, trust, and honesty. Love becomes a conscious, radical act of transformation.",
+      "author": "bell hooks",
+      "book": "All About Love (2000)"
+    },
+    {
+      "id": "8",
+      "key": "love is courageous will",
+      "title": "Love as Courageous Will",
+      "content": "Rollo May saw love as a bold affirmation of another's existence. True love takes courage and is rooted in our will to engage in life meaningfully and with depth.",
+      "author": "Rollo May",
+      "book": "Love and Will"
+    },
+    {
+      "id": "9",
+      "key": "love is chemical bond",
+      "title": "Love as a Chemical Bond",
+      "content": "Helen Fisher explores how love is wired into our brains. She shows how dopamine, oxytocin, and serotonin create feelings of attraction and attachment—revealing love as a natural, biological force.",
+      "author": "Helen Fisher",
+      "book": "Why We Love"
+    },
+    {
+      "id": "10",
+      "key": "love is divine command",
+      "title": "Love as Divine Command",
+      "content": "Kierkegaard taught that real love is a duty commanded by God. It doesn't depend on emotions or attraction, but on a commitment to love others regardless of how we feel.",
+      "author": "Søren Kierkegaard",
+      "book": "Works of Love"
+    },
+    {
+      "id": "11",
+      "key": "love is benevolence",
+      "title": "Love as Benevolence",
+      "content": "For Confucius, love is a central virtue (ren) expressed through empathy, kindness, and social harmony. True love shows in how we behave toward others with respect and integrity.",
+      "author": "Confucius",
+      "book": "The Analects"
+    },
+    {
+      "id": "12",
+      "key": "love is moral respect",
+      "title": "Love as Moral Respect",
+      "content": "Kant saw love not as a fleeting emotion, but a rational duty. It means treating others not as tools for our desires but as valuable in themselves—dignified and free.",
+      "author": "Immanuel Kant",
+      "book": "The Metaphysics of Morals"
+    },
+    {
+      "id": "13",
+      "key": "love is individuation",
+      "title": "Love as Individuation",
+      "content": "Jung believed love reveals parts of ourselves we can't see. Through loving another, we begin to integrate our unconscious and become more whole as individuals.",
+      "author": "Carl Jung",
+      "book": "The Psychology of the Transference"
+    },
+    {
+      "id": "14",
+      "key": "love is redemptive justice",
+      "title": "Love as Redemptive Justice",
+      "content": "Dr. King championed agape—a selfless love that seeks justice and peace for all, including enemies. It’s a love that transforms both people and society.",
+      "author": "Martin Luther King Jr.",
+      "book": "Strength to Love"
+    },
+    {
+      "id": "15",
+      "key": "love is liquid",
+      "title": "Love as Liquid Modernity",
+      "content": "Bauman suggests that in our fast-paced, consumer culture, love has become unstable. We fear commitment and treat relationships as disposable, making true intimacy difficult.",
+      "author": "Zygmunt Bauman",
+      "book": "Liquid Love"
+    },
+    {
+      "id": "16",
+      "key": "love is struggle for freedom",
+      "title": "Love as a Struggle for Freedom",
+      "content": "Sartre viewed love as a paradox—an attempt to possess another’s freedom while preserving our own. Love often becomes conflict between control and liberation.",
+      "author": "Jean-Paul Sartre",
+      "book": "Being and Nothingness"
+    },
+    {
+      "id": "17",
+      "key": "love is spiritual growth",
+      "title": "Love as Spiritual Growth",
+      "content": "Peck defined love as the will to nurture personal or spiritual development, in ourselves or others. Love is hard work, often involving effort, sacrifice, and change.",
+      "author": "M. Scott Peck",
+      "book": "The Road Less Traveled"
+    },
+    {
+      "id": "18",
+      "key": "love is joy from external cause",
+      "title": "Love as Joy from an External Cause",
+      "content": "Spinoza described love as a form of joy arising from our awareness of something good in the world, something that enhances our sense of being and power to act.",
+      "author": "Baruch Spinoza",
+      "book": "Ethics"
+    },
+    {
+      "id": "19",
+      "key": "love is divine longing",
+      "title": "Love as Divine Longing",
+      "content": "For Rumi, love is a sacred longing for union with the divine. Through poetry, he expresses how love shatters ego and connects us to a higher truth and beauty.",
+      "author": "Rumi",
+      "book": "The Masnavi"
+    },
+    {
+      "id": "20",
+      "key": "love is the meaning of life",
+      "title": "Love as Life’s Ultimate Meaning",
+      "content": "Tolstoy believed that love is the essence of life. It drives nonviolence, compassion, and the search for spiritual truth. Love, for him, is what gives life its purpose.",
+      "author": "Leo Tolstoy",
+      "book": "The Kingdom of God Is Within You"
+    },
+    {
+      "id": 21,
+      "key": "love is conscious sacrifice",
+      "title": "Love as Conscious Sacrifice",
+      "content": "True love willingly lets go of ego and comfort in favor of another’s growth. It’s not about losing yourself but giving meaningfully without demand.",
+      "author": "Erich Fromm",
+      "book": "The Art of Loving (1956)"
+    },
+    {
+      "id": 22,
+      "key": "love is radical empathy",
+      "title": "Love as Radical Empathy",
+      "content": "To love is to truly see another person — not as a reflection of your desires, but as a complete being with their own story. Love listens deeply before it speaks.",
+      "author": "bell hooks",
+      "book": "All About Love (2000)"
+    }
+  ]
+}
